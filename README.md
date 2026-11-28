@@ -22,4 +22,4 @@ fossilcake shipper since late 2024 <3
 
 
 <p align="center">
-SINABIHAN NA KITANG TUMAKBO PAPALAYO SA MUNDONG— NAKAKAPAGPABAGABAG.
+what you gonna do now? 'cause everybodies seen what you hide.
