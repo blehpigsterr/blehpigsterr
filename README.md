@@ -11,3 +11,6 @@
   <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/60165fa8-8d8f-4ce8-bccd-046c855c01cf" />
   <p align="center">
   Sayo-Nara
+  
+  <p align="center">
+death bed awaits me
