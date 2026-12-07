@@ -7,3 +7,6 @@
 
 <p align="center">
 <img width="150" height="20" alt="blinkiesCafe-FS" src="https://github.com/user-attachments/assets/acba8b0d-00b3-4dae-8537-b633c9b7f7ea" />
+
+<p align="center">
+𝔟𝔦𝔤𝔤𝔢𝔰𝔱 𝔰𝔬𝔲𝔩𝔳𝔢𝔰𝔱𝔢𝔯 𝔰𝔦𝔪𝔭 𝔦𝔫 𝔱𝔥𝔢 𝔭𝔩𝔞𝔫𝔢𝔱 <3
