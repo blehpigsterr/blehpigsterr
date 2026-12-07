@@ -1,6 +1,9 @@
 
 <p align="center">
-<a href="https://visitorbadge.io//status?path=blehpigsterr"><img src="https://api.visitorbadge.io/api/visitors?path=blehpigsterr&label=hi&labelColor=%23ffffff&countColor=%23c2304b&style=flat-square" /></a>
+<a href="https://visitorbadge.io/status?path=blehpigsterr"><img src="https://api.visitorbadge.io/api/visitors?path=blehpigsterr&label=cuties%20%C2%B4%E0%BD%80%60&labelColor=%23ffffff&countColor=%23ea4aaa&style=flat-square" /></a>
 
 <p align="center">
-sorry guys
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/43b68089-fc37-4ee7-9b38-1c40250d2219" />
+
+<p align="center">
+<img width="150" height="20" alt="blinkiesCafe-FS" src="https://github.com/user-attachments/assets/acba8b0d-00b3-4dae-8537-b633c9b7f7ea" />
