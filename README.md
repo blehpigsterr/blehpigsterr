@@ -11,3 +11,10 @@
 
 <p align="center">
 𝔟𝔦𝔤𝔤𝔢𝔰𝔱 𝔰𝔬𝔲𝔩𝔳𝔢𝔰𝔱𝔢𝔯 𝔰𝔦𝔪𝔭 𝔦𝔫 𝔱𝔥𝔢 𝔭𝔩𝔞𝔫𝔢𝔱 <3
+
+<p align="center">
+<img width="995" height="30" alt="image" src="https://github.com/user-attachments/assets/9ac7e6a4-26b5-4a7d-8910-9e25af5daaea" />
+
+
+<p align="center">
+𝔡𝔫𝔦 𝔩𝔦𝔰𝔱: 𝔞𝔩𝔩 𝔱𝔥𝔞𝔱 𝔟𝔞𝔡 𝔰𝔱𝔲𝔣𝔣 𝔢𝔳𝔢𝔯𝔶𝔬𝔫𝔢 𝔥𝔞𝔱𝔢𝔰 𝔞𝔫𝔡 𝔢𝔶𝔢𝔰𝔱𝔯𝔞𝔦𝔫 𝔭𝔬𝔫𝔦𝔢𝔰 𝔲𝔫𝔩𝔢𝔰𝔰 𝔶𝔬𝔲 𝔠𝔥𝔞𝔫𝔤𝔢 𝔶𝔬𝔲𝔯 𝔰𝔨𝔦𝔫
